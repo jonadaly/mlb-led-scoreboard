@@ -23,7 +23,7 @@ from data.paths import *
 import cli
 from driver import RGBMatrixOptions
 
-SCROLLING_SPEEDS = [0.3, 0.2, 0.1, 0.075, 0.05, 0.025, 0.01]
+SCROLLING_SPEEDS = [0.3, 0.2, 0.1, 0.075, 0.05, 0.025, 0.01, 0.005, 0.001]
 
 
 DEFAULT_SCROLLING_SPEED = 2
